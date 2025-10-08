@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandwidth Pricing Table (Blue Theme)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lucida+Grande&family=Arial&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lucida Grande', Arial, sans-serif;
+            background-color: #f5f8ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+        .pricing-grid {
+            border-collapse: collapse;
+            border: 1px solid #c0d6f9;
+        }
+        .pricing-grid td {
+            padding: 12px 20px;
+            text-align: center;
+            border: 1px solid #c0d6f9;
+            background-color: #eaf1fc;
+            font-size: 14px;
+            color: #444;
+        }
+        .header-row td {
+            background-color: #4287f5;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-color: #4287f5;
+        }
+        .feature-cell {
+            background-color: #4287f5;
+            color: white;
+            text-align: left;
+            font-weight: bold;
+            font-size: 15px;
+            padding-left: 15px;
+        }
+        .price-row td {
+            background-color: transparent;
+            border: none;
+            padding-top: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #2a5ad7;
+        }
+        .price-row td:first-child {
+            visibility: hidden;
+        }
+        .check-mark {
+            color: #2a5ad7;
+            font-weight: bold;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+<table class="pricing-grid">
+    <tbody>
+        <tr class="header-row">
+            <td></td>
+            <td>Basic Cloud</td>
+            <td>Pro Cloud</td>
+            <td>Business Cloud</td>
+            <td>Enterprise Cloud</td>
+        </tr>
+        <tr>
+            <td class="feature-cell">Storage Space</td>
+            <td>1 GB</td>
+            <td>5 GB</td>
+            <td>10 GB</td>
+            <td>50 GB</td>
+        </tr>
+        <tr>
+            <td class="feature-cell">Bandwidth</td>
+            <td>100 GB</td>
+            <td>250 GB</td>
+            <td>500 GB</td>
+            <td>Unlimited</td>
+        </tr>
+        <tr>
+            <td class="feature-cell">MySQL Databases</td>
+            <td>2</td>
+            <td>5</td>
+            <td>Unlimited</td>
+            <td>Unlimited</td>
+        </tr>
+        <tr>
+            <td class="feature-cell">Setup</td>
+            <td>$9.90</td>
+            <td>$4.90</td>
+            <td>Free</td>
+            <td>Free</td>
+        </tr>
+        <tr>
+            <td class="feature-cell">PHP 8</td>
+            <td class="check-mark">✓</td>
+            <td class="check-mark">✓</td>
+            <td class="check-mark">✓</td>
+            <td class="check-mark">✓</td>
+        </tr>
+        <tr>
+            <td class="feature-cell">Node.js</td>
+            <td class="check-mark">✓</td>
+            <td class="check-mark">✓</td>
+            <td class="check-mark">✓</td>
+            <td class="check-mark">✓</td>
+        </tr>
+        <tr class="price-row">
+            <td>Price per month</td>
+            <td>$4.90</td>
+            <td>$9.90</td>
+            <td>$19.90</td>
+            <td>$29.90</td>
+        </tr>
+    </tbody>
+</table>
+</body>
+</html>
